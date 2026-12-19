@@ -1,0 +1,16 @@
+checks/
+__pycache__/
+*.log
+
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+.openai/
+*.kml
+*.kmz
+*.gpx
+*.tar.gz
+/dist/route.json
+/dist/taihang-route.json
